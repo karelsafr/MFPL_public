@@ -1,0 +1,5 @@
+Druh: behove_chybny
+Způsob ověření: odvození podle specifikace; nejde o log interpretu.
+Výstup (jedno číslo na řádku):
+99
+Ukončení: R01 na tokenu 11; Součet99+1=100 mimo0..99; přiřazení neproběhne, hodnota7 zůstane99.

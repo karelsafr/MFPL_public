@@ -1,0 +1,5 @@
+Druh: bezny
+Způsob ověření: odvození podle specifikace; nejde o log interpretu.
+Výstup (jedno číslo na řádku):
+5
+Ukončení: úspěch

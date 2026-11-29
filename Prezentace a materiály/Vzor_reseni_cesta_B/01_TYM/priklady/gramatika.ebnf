@@ -1,0 +1,10 @@
+(* Metanotace: tato gramatika sama není program ÚŘAD 404. *)
+program = block, EOF ;
+block = "90", { stmt }, "91" ;
+stmt = "10", nat, expr | "11", nat, expr | "12", expr
+     | "13", expr, block, block | "14", expr, block ;
+expr = "20", nat | "21", nat | "22", expr, expr | "23", expr, expr
+     | "24", expr, expr | "25", expr, expr | "26" | "27"
+     | "28", expr | "29", expr, expr ;
+(* nat: jeden token 0 nebo [1-9][0-9]*; EOF: konec vstupu. *)
+(* Zdroj: pouze ASCII číslice a mezera/tabulátor/CR/LF, UTF-8 bez BOM. *)

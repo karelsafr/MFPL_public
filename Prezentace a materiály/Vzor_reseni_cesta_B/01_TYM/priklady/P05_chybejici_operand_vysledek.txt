@@ -1,0 +1,5 @@
+Druh: syntakticky_chybny
+Způsob ověření: odvození podle specifikace; nejde o log interpretu.
+Výstup (jedno číslo na řádku):
+(žádný)
+Ukončení: S01 na tokenu 6; Token91 se objevil místo druhého výrazu součtu; běh nezačal.

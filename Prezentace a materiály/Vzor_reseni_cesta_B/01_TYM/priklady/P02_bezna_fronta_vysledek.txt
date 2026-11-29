@@ -1,0 +1,7 @@
+Druh: bezny
+Způsob ověření: odvození podle specifikace; nejde o log interpretu.
+Výstup (jedno číslo na řádku):
+1
+2
+99
+Ukončení: úspěch

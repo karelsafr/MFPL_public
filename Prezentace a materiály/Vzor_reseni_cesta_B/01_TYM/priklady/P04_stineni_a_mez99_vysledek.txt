@@ -1,0 +1,6 @@
+Druh: hranicni
+Způsob ověření: odvození podle specifikace; nejde o log interpretu.
+Výstup (jedno číslo na řádku):
+0
+99
+Ukončení: úspěch
