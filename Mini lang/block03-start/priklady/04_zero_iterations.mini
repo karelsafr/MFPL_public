@@ -1,0 +1,15 @@
+fun initial() {
+  print 100;
+  return 0;
+}
+
+fun update(i) {
+  print 200;
+  return i + 1;
+}
+
+fun main() {
+  for (var i = initial(); false; i = update(i)) {
+    print 300;
+  }
+}

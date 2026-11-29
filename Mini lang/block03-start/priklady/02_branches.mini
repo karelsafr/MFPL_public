@@ -1,0 +1,12 @@
+fun main() {
+  if (true) {
+    print 10;
+  } else {
+    print 1 + true;
+  }
+  if (false) {
+    print 1 + true;
+  } else {
+    print 20;
+  }
+}

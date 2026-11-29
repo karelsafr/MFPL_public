@@ -1,0 +1,15 @@
+fun update(i) {
+  print 99;
+  return i + 1;
+}
+
+fun answer() {
+  for (var i = 0; i < 3; i = update(i)) {
+    return 42;
+  }
+  return 0;
+}
+
+fun main() {
+  print answer();
+}

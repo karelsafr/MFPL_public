@@ -1,0 +1,11 @@
+[
+  {"file": "01_locals.mini", "command": "run", "stdout": "5\n1\n", "stderr_contains": "", "exit": 0},
+  {"file": "02_branches.mini", "command": "run", "stdout": "10\n20\n", "stderr_contains": "", "exit": 0},
+  {"file": "03_nested_loops.mini", "command": "run", "stdout": "0\n1\n10\n11\n", "stderr_contains": "", "exit": 0},
+  {"file": "04_zero_iterations.mini", "command": "run", "stdout": "100\n", "stderr_contains": "", "exit": 0},
+  {"file": "05_loop_shadowing.mini", "command": "run", "stdout": "99\n99\n7\n", "stderr_contains": "", "exit": 0},
+  {"file": "06_return_before_update.mini", "command": "run", "stdout": "42\n", "stderr_contains": "", "exit": 0},
+  {"file": "07_discarded_result.mini", "command": "run", "stdout": "7\n1\n", "stderr_contains": "", "exit": 0},
+  {"file": "08_if_type_error.mini", "command": "run", "stdout": "", "stderr_contains": "runtime: if condition must be bool", "exit": 1},
+  {"file": "09_for_type_error.mini", "command": "run", "stdout": "", "stderr_contains": "runtime: for condition must be bool", "exit": 1}
+]

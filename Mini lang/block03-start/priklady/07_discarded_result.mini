@@ -1,0 +1,9 @@
+fun noisy() {
+  print 7;
+  return 9;
+}
+
+fun main() {
+  noisy();
+  print 1;
+}
